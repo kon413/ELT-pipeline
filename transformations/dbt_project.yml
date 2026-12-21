@@ -1,0 +1,14 @@
+name: stripe_customer_elt
+version: 1.0.0
+config-version: 2
+
+profile: stripe_customer_elt
+
+model-paths: ["models"]
+
+models:
+  stripe_customer_elt:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
